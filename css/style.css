@@ -1,356 +1,172 @@
 /* Reset & Global Styles */
 * { 
-  margin: 0; 
-  padding: 0; 
-  box-sizing: border-box; 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
 }
 
 body {
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  line-height: 1.6;
-  color: #333;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  background: #f8f9fa;
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #f0f0f0;
 }
 
-/* Navigation - Same for all pages */
+/* Navigation */
 nav {
-  background: rgba(34, 34, 34, 0.95);
-  padding: 18px 0;
-  position: fixed;
-  width: 100%;
-  top: 0;
-  z-index: 1000;
-  backdrop-filter: blur(10px);
+    background: #222;
+    padding: 15px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
 }
 
 nav ul {
-  list-style: none;
-  display: flex;
-  justify-content: center;
-  gap: 30px;
-  flex-wrap: wrap;
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 20px;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0 20px;
 }
 
 nav a {
-  color: white;
-  text-decoration: none;
-  font-weight: 600;
-  font-size: 15px;
-  transition: color 0.3s ease;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
 }
 
 nav a:hover {
-  color: #ffcc00;
+    color: #ffcc00;
 }
 
-/* Homepage Hero Section */
+/* Hero Section - MULTIPLE PATH OPTIONS */
 .hero-section {
-  flex: 1;
-  background: 
-    linear-gradient(135deg, rgba(0, 74, 173, 0.85) 0%, rgba(0, 0, 0, 0.7) 100%),
-    url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80') center/cover no-repeat;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  color: white;
-  padding: 120px 20px 80px;
-  min-height: 100vh;
+    flex: 1;
+    background: 
+        linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+        url('images/traqzo-hero-static.jpeg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 120px 20px 80px;
+    margin-top: 50px;
+    min-height: 100vh;
 }
+
+/* If above doesn't work, try this background instead: */
+/* .hero-section {
+    flex: 1;
+    background: 
+        linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+        url('../images/traqzo-hero-static.jpeg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 120px 20px 80px;
+    margin-top: 50px;
+    min-height: 100vh;
+} */
 
 .hero-content {
-  max-width: 900px;
-  padding: 0 20px;
+    max-width: 800px;
+    padding: 0 20px;
 }
 
 .hero-content h1 {
-  font-size: 3.5rem;
-  margin-bottom: 25px;
-  font-weight: 700;
-  line-height: 1.2;
-  text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+    font-size: 3rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
 }
 
 .hero-content p {
-  font-size: 1.3rem;
-  margin-bottom: 40px;
-  line-height: 1.6;
-  text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
-  opacity: 0.95;
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
 }
 
 /* CTA Buttons */
 .cta-buttons {
-  display: flex;
-  gap: 25px;
-  justify-content: center;
-  flex-wrap: wrap;
-  margin-top: 30px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
 }
 
 .cta-button {
-  display: inline-block;
-  padding: 18px 35px;
-  background: #ffcc00;
-  color: #222;
-  text-decoration: none;
-  border-radius: 8px;
-  font-weight: 700;
-  font-size: 1.1rem;
-  transition: all 0.3s ease;
-  min-width: 200px;
-  border: 2px solid #ffcc00;
-  box-shadow: 0 4px 15px rgba(255, 204, 0, 0.3);
+    display: inline-block;
+    padding: 15px 30px;
+    background: #ffcc00;
+    color: #222;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    min-width: 180px;
 }
 
 .cta-button:hover {
-  background: transparent;
-  color: #ffcc00;
-  transform: translateY(-3px);
-  box-shadow: 0 6px 20px rgba(255, 204, 0, 0.4);
+    background: #ffaa00;
+    transform: translateY(-2px);
 }
 
 .cta-button.secondary {
-  background: transparent;
-  color: white;
-  border: 2px solid white;
+    background: transparent;
+    color: white;
+    border: 2px solid white;
 }
 
 .cta-button.secondary:hover {
-  background: white;
-  color: #222;
-}
-
-/* Page Hero Section - For all other pages */
-.page-hero {
-  background: 
-    linear-gradient(135deg, rgba(0, 74, 173, 0.85) 0%, rgba(0, 0, 0, 0.7) 100%),
-    url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80') center/cover no-repeat;
-  padding: 140px 20px 60px;
-  text-align: center;
-  color: white;
-  min-height: 50vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.page-hero h1 {
-  font-size: 3rem;
-  margin-bottom: 20px;
-  font-weight: 700;
-}
-
-.page-hero p {
-  font-size: 1.2rem;
-  max-width: 600px;
-  margin: 0 auto;
-  opacity: 0.95;
-}
-
-/* Main Content Area */
-main {
-  flex: 1;
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 60px 20px;
-  width: 100%;
-}
-
-/* Content Sections */
-.content-section {
-  margin-bottom: 60px;
-}
-
-.content-section h2 {
-  color: #004aad;
-  font-size: 2.2rem;
-  margin-bottom: 25px;
-  text-align: center;
-}
-
-.content-section h3 {
-  color: #004aad;
-  font-size: 1.5rem;
-  margin: 30px 0 15px;
-}
-
-.content-section p {
-  margin-bottom: 15px;
-  font-size: 1.1rem;
-  line-height: 1.7;
-}
-
-/* Service Grid */
-.services-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 30px;
-  margin-top: 40px;
-}
-
-.service-card {
-  background: white;
-  padding: 30px;
-  border-radius: 10px;
-  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
-  transition: transform 0.3s ease;
-}
-
-.service-card:hover {
-  transform: translateY(-5px);
-}
-
-/* Forms */
-form {
-  background: white;
-  padding: 40px;
-  border-radius: 10px;
-  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
-  max-width: 600px;
-  margin: 40px auto;
-}
-
-.form-group {
-  margin-bottom: 25px;
-}
-
-.form-group label {
-  display: block;
-  margin-bottom: 8px;
-  font-weight: 600;
-  color: #333;
-}
-
-.form-group input,
-.form-group select,
-.form-group textarea {
-  width: 100%;
-  padding: 12px 15px;
-  border: 2px solid #e1e5e9;
-  border-radius: 6px;
-  font-size: 16px;
-  transition: border-color 0.3s ease;
-}
-
-.form-group input:focus,
-.form-group select:focus,
-.form-group textarea:focus {
-  outline: none;
-  border-color: #004aad;
-}
-
-.submit-btn {
-  background: #004aad;
-  color: white;
-  padding: 15px 30px;
-  border: none;
-  border-radius: 6px;
-  font-size: 16px;
-  font-weight: 600;
-  cursor: pointer;
-  transition: background 0.3s ease;
-  width: 100%;
-}
-
-.submit-btn:hover {
-  background: #00337a;
-}
-
-/* Client Login Button */
-.client-login {
-  display: inline-block;
-  padding: 12px 25px;
-  background: #2C3E50;
-  color: #fff;
-  text-decoration: none;
-  border-radius: 6px;
-  font-weight: 600;
-  margin-top: 15px;
-  transition: background 0.3s ease;
-}
-
-.client-login:hover {
-  background: #1a252e;
+    background: white;
+    color: #222;
 }
 
 /* Footer */
 footer {
-  background: #222;
-  color: white;
-  text-align: center;
-  padding: 30px 20px;
-  margin-top: auto;
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: auto;
 }
 
 footer p {
-  margin: 8px 0;
-  font-size: 15px;
-  opacity: 0.9;
+    margin: 5px 0;
+    font-size: 14px;
 }
 
 /* Responsive */
 @media (max-width: 768px) {
-  nav ul {
-    gap: 15px;
-  }
-  
-  nav a {
-    font-size: 14px;
-  }
-  
-  .hero-content h1 {
-    font-size: 2.5rem;
-  }
-  
-  .hero-content p {
-    font-size: 1.1rem;
-  }
-  
-  .cta-buttons {
-    flex-direction: column;
-    align-items: center;
-    gap: 15px;
-  }
-  
-  .cta-button {
-    width: 100%;
-    max-width: 280px;
-    padding: 16px 25px;
-  }
-  
-  .page-hero {
-    padding: 120px 20px 40px;
-    min-height: 40vh;
-  }
-  
-  .page-hero h1 {
-    font-size: 2.2rem;
-  }
-  
-  .page-hero p {
-    font-size: 1.1rem;
-  }
-  
-  main {
-    padding: 40px 15px;
-  }
-  
-  .content-section h2 {
-    font-size: 1.8rem;
-  }
-  
-  .services-grid {
-    grid-template-columns: 1fr;
-  }
-  
-  form {
-    padding: 25px;
-  }
+    nav ul {
+        gap: 15px;
+    }
+    
+    .hero-content h1 {
+        font-size: 2.2rem;
+    }
+    
+    .hero-content p {
+        font-size: 1rem;
+    }
+    
+    .cta-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .cta-button {
+        width: 100%;
+        max-width: 250px;
+    }
 }

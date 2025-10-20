@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Track Order - Traqzo Transportation Solutions</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/master.css">
 </head>
 <body>
 
@@ -21,35 +21,33 @@
     </ul>
   </nav>
 
-  <section class="page-hero">
-    <div>
+  <section class="hero-section">
+    <div class="hero-content">
       <h1>Track Your Shipment</h1>
       <p>Enter your AWB or Reference ID to check the latest status</p>
-    </div>
-  </section>
-
-  <main>
-    <div class="content-section">
-      <form onsubmit="event.preventDefault(); alert('Tracking system coming soon! For detailed tracking, please log in to your client dashboard.');">
-        <div class="form-group">
-          <label for="awb">AWB / Reference ID:</label>
-          <input type="text" id="awb" name="awb" required placeholder="Enter your tracking number">
-        </div>
-        
-        <button type="submit" class="submit-btn">Track Shipment</button>
-      </form>
       
-      <div style="text-align: center; margin-top: 30px;">
-        <p style="font-style: italic; margin-bottom: 20px;">
-          (This is a placeholder – backend integration will be added later.)
-        </p>
-        <p style="margin-bottom: 15px;">
-          For detailed tracking and comprehensive reports, please access your client dashboard:
-        </p>
-        <a href="client-login.html" class="client-login">Access Client Dashboard</a>
+      <div class="content-section">
+        <form onsubmit="event.preventDefault(); alert('Tracking system coming soon! For detailed tracking, please log in to your client dashboard.');">
+          <div class="form-group">
+            <label for="awb">AWB / Reference ID:</label>
+            <input type="text" id="awb" name="awb" required placeholder="Enter your tracking number">
+          </div>
+          
+          <button type="submit" class="submit-btn">Track Shipment</button>
+        </form>
+        
+        <div style="text-align: center; margin-top: 30px;">
+          <p style="font-style: italic; margin-bottom: 20px;">
+            (This is a placeholder – backend integration will be added later.)
+          </p>
+          <p style="margin-bottom: 15px;">
+            For detailed tracking and comprehensive reports, please access your client dashboard:
+          </p>
+          <a href="client-login.html" class="cta-button">Access Client Dashboard</a>
+        </div>
       </div>
     </div>
-  </main>
+  </section>
 
   <footer>
     <p>© 2025 Traqzo Transportation Solutions</p>

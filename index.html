@@ -1,45 +1,180 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Traqzo - Pan India 4PL Logistics Solutions</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traqzo - Pan India 4PL Logistics Solutions</title>
+    <style>
+        * { 
+            margin: 0; 
+            padding: 0; 
+            box-sizing: border-box; 
+        }
+
+        html, body {
+            height: 100%;
+            overflow: hidden; /* KILLS ALL SCROLLING */
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+        }
+
+        nav {
+            background: transparent; /* REMOVED BLACK BACKGROUND */
+            padding: 15px 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            border: none; /* REMOVES ANY LINES */
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin: 0;
+            padding: 0 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #ffcc00;
+        }
+
+        /* Hero Section - FULL SCREEN NO SCROLL */
+        .hero-section {
+            flex: 1;
+            background: 
+                linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('images/traqzo-hero-static.jpeg') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            height: 100vh; /* FORCES FULL SCREEN */
+            width: 100vw;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            padding: 0 20px;
+        }
+
+        .hero-content h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+
+        /* CTA Buttons */
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 15px 30px;
+            background: #ffcc00;
+            color: #222;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            min-width: 180px;
+            transition: all 0.3s ease;
+        }
+
+        .cta-button:hover {
+            background: #ffaa00;
+            transform: translateY(-2px);
+            box-shadow: 0 0 20px rgba(255, 204, 0, 0.7);
+        }
+
+        .cta-button.secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .cta-button.secondary:hover {
+            background: white;
+            color: #222;
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.7);
+        }
+
+        /* Footer - ON BACKGROUND */
+        footer {
+            background: transparent; /* COMPLETELY TRANSPARENT */
+            color: white;
+            text-align: center;
+            padding: 20px;
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            border: none; /* REMOVES ANY LINES */
+        }
+
+        footer p {
+            margin: 5px 0;
+            font-size: 14px;
+        }
+
+        /* KILL ALL HR LINES */
+        hr {
+            display: none !important;
+        }
+    </style>
 </head>
 <body>
 
-  <!-- Navigation -->
-  <nav>
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="services.html">Services</a></li>
-      <li><a href="technology.html">Technology</a></li>
-      <li><a href="contact.html">Contact</a></li>
-      <li><a href="request.html">Request Service</a></li>
-      <li><a href="track.html">Track Order</a></li>
-      <li><a href="client-login.html">Client Login</a></li>
-    </ul>
-  </nav>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="technology.html">Technology</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="request.html">Request Service</a></li>
+            <li><a href="track.html">Track Order</a></li>
+            <li><a href="client-login.html">Client Login</a></li>
+        </ul>
+    </nav>
 
-  <!-- Hero Section -->
-  <section class="hero-section">
-    <div class="hero-content">
-      <h1>Pan-India Modular Logistics</h1>
-      <p>Pick manpower, warehousing, first/last mile, or full 3PL. Vehicles, warehouses, and trained manpower on demand. Daily tracking, SLA reviews, damage-rate control.</p>
-      
-      <div class="cta-buttons">
-        <a href="request.html" class="cta-button">Request Service</a>
-        <a href="track.html" class="cta-button secondary">Track Order</a>
-      </div>
-    </div>
-  </section>
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1>Pan-India Modular Logistics</h1>
+            <p>Pick manpower, warehousing, first/last mile, or full 3PL. Vehicles, warehouses, and trained manpower on demand. Daily tracking, SLA reviews, damage-rate control.</p>
+            
+            <div class="cta-buttons">
+                <a href="request.html" class="cta-button">Request Service</a>
+                <a href="track.html" class="cta-button secondary">Track Order</a>
+            </div>
+        </div>
+    </section>
 
-  <!-- Footer -->
-  <footer>
-    <p>© 2025 Traqzo Transportation Solutions</p>
-    <p>Email: support@traqzo.in | Pudukkottai, Tamil Nadu, India</p>
-  </footer>
+    <footer>
+        <p>© 2025 Traqzo Transportation Solutions</p>
+        <p>Email: support@traqzo.in | Pudukkottai, Tamil Nadu, India</p>
+    </footer>
 
 </body>
 </html>
