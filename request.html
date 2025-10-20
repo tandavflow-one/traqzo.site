@@ -17,39 +17,45 @@
       <li><a href="contact.html">Contact</a></li>
       <li><a href="request.html">Request Service</a></li>
       <li><a href="track.html">Track Order</a></li>
+      <li><a href="client-login.html">Client Login</a></li>
     </ul>
   </nav>
 
-  <!-- Header -->
-  <header>
-    <h1>Request a Service</h1>
-    <p>Tell us what you need — we’ll confirm within 2 hours.</p>
+  <!-- Hero Section with Static Background Image -->
+  <header class="hero-bg">
+    <img src="images/traqzo-hero-static.jpeg" alt="Traqzo Supply Chain Illustration" class="bg-image">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Request a Service</h1>
+      <p>Tell us what you need – we'll confirm within 2 hours.</p>
+    </div>
   </header>
 
   <!-- Main Content -->
   <main>
     <form>
-      <label>Name:<br><input type="text" name="name"></label><br><br>
-      <label>Company:<br><input type="text" name="company"></label><br><br>
-      <label>Email:<br><input type="email" name="email"></label><br><br>
-      <label>Phone:<br><input type="tel" name="phone"></label><br><br>
+      <label>Name:<br><input type="text" name="name" required></label><br><br>
+      <label>Company:<br><input type="text" name="company" required></label><br><br>
+      <label>Email:<br><input type="email" name="email" required></label><br><br>
+      <label>Phone:<br><input type="tel" name="phone" required></label><br><br>
       <label>Service Needed:<br>
-        <select name="service">
+        <select name="service" required>
+          <option value="">Select a service</option>
           <option>Transportation</option>
           <option>Warehousing</option>
           <option>Manpower</option>
-          <option>Last‑Mile Delivery</option>
+          <option>Last-Mile Delivery</option>
           <option>Dark Stores</option>
           <option>Supply Chain Consultancy</option>
           <option>Safety Consultancy</option>
         </select>
       </label><br><br>
-      <label>Pickup Location:<br><input type="text" name="pickup"></label><br><br>
-      <label>Drop Location:<br><input type="text" name="drop"></label><br><br>
+      <label>Pickup Location:<br><input type="text" name="pickup" required></label><br><br>
+      <label>Drop Location:<br><input type="text" name="drop" required></label><br><br>
       <label>Notes:<br><textarea name="notes"></textarea></label><br><br>
       <button type="submit">Submit Request</button>
     </form>
-    <p><em>(Form is placeholder — backend integration will come later.)</em></p>
+    <p><em>(Form is placeholder – backend integration will come later.)</em></p>
   </main>
 
   <!-- Footer -->
