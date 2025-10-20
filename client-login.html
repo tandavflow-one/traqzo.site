@@ -2,12 +2,12 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Client Login - Traqzo</title>
-  <link rel="stylesheet" href="css/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Client Login - Traqzo Transportation Solutions</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- Navigation -->
   <nav>
     <ul>
       <li><a href="index.html">Home</a></li>
@@ -21,30 +21,38 @@
     </ul>
   </nav>
 
-  <!-- Hero Section with Static Background Image -->
-  <header class="hero-bg">
-    <img src="images/traqzo-hero-static.jpeg" alt="Traqzo Supply Chain Illustration" class="bg-image">
-    <div class="hero-overlay"></div>
-    <div class="hero-content">
+  <section class="page-hero">
+    <div>
       <h1>Client Dashboard Login</h1>
-      <p>Access your live tracking, SLA reports, and MIS data.</p>
+      <p>Access your live tracking, SLA reports, and MIS data</p>
     </div>
-  </header>
+  </section>
 
-  <!-- Main Content -->
   <main>
-    <form>
-      <label>Email:<br><input type="email" name="email" required></label><br><br>
-      <label>Password:<br><input type="password" name="password" required></label><br><br>
-      <button type="submit">Login</button>
-    </form>
-    <p><em>(This is a placeholder – backend integration will come later.)</em></p>
+    <div class="content-section">
+      <form>
+        <div class="form-group">
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="password">Password:</label>
+          <input type="password" id="password" name="password" required>
+        </div>
+        
+        <button type="submit" class="submit-btn">Login to Dashboard</button>
+      </form>
+      
+      <p style="text-align: center; margin-top: 20px; font-style: italic;">
+        (This is a placeholder – backend integration will come later.)
+      </p>
+    </div>
   </main>
 
-  <!-- Footer -->
   <footer>
     <p>© 2025 Traqzo Transportation Solutions</p>
-    <p>Email: support@traqzo.in | Pudukkottai, India</p>
+    <p>Email: support@traqzo.in | Pudukkottai, Tamil Nadu, India</p>
   </footer>
 
 </body>
