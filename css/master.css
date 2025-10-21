@@ -1,4 +1,4 @@
-/* FIXED master.css - BETTER SPACING & NO SCROLL */
+/* master.css - COMPACT ONE-PAGE LAYOUT WITH FORM STYLES */
 * {
     margin: 0;
     padding: 0;
@@ -7,18 +7,18 @@
 
 html, body {
     height: 100%;
-    overflow: hidden; /* NO SCROLLING */
+    overflow: auto;
     font-family: 'Arial', sans-serif;
 }
 
 body {
     background: 
-        linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), /* DARKER FOR BETTER CONTRAST */
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
         url('../images/traqzo-hero-static.jpeg') center/cover no-repeat fixed;
-    color: rgba(255, 255, 255, 0.95); /* BETTER WHITE */
+    color: white;
 }
 
-/* Navigation - Smaller */
+/* Navigation - More Compact */
 nav {
     position: fixed;
     top: 0;
@@ -37,6 +37,8 @@ nav ul {
     align-items: center;
     gap: 1rem;
     flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
 }
 
 nav a {
@@ -50,13 +52,20 @@ nav a {
     font-size: 0.85rem;
 }
 
+nav a:hover {
+    color: #FFD700;
+    text-shadow: 0 0 15px rgba(255, 215, 0, 0.8);
+    transform: translateY(-2px);
+}
+
 /* Hero Section - COMPACT for one page */
 .hero-section {
     height: 100vh;
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 70px 1rem 80px; /* LESS SPACE FOR HEADER/FOOTER */
+    text-align: center;
+    padding: 100px 1rem 120px;
     background: transparent;
     overflow: hidden;
 }
@@ -66,26 +75,30 @@ nav a {
     width: 100%;
     background: transparent;
     margin: 0 auto;
-    text-align: center;
 }
 
 .hero-content h1 {
     font-size: 2.5rem;
-    margin-bottom: 1rem;
-    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+    margin-bottom: 1.5rem;
+    text-shadow: 0 0 20px rgba(255, 215, 0, 0.6),
+                 0 0 40px rgba(255, 215, 0, 0.4),
+                 0 0 60px rgba(255, 140, 0, 0.2);
+    color: #FFD700;
+    font-weight: bold;
+    letter-spacing: 1px;
 }
 
 .hero-content > p {
-    font-size: 1.2rem;
+    font-size: 1.1rem;
     margin-bottom: 2rem;
-    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.6);
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
     color: rgba(255, 255, 255, 0.9);
 }
 
 /* Content Sections - COMPACT */
 .content-section {
     background: transparent;
-    margin: 1.5rem auto;
+    margin: 1rem auto;
     max-width: 1200px;
     width: 100%;
 }
@@ -93,30 +106,41 @@ nav a {
 .content-section h2 {
     color: #FFD700;
     font-size: 1.8rem;
-    margin-bottom: 1.5rem;
-    text-shadow: 0 0 10px rgba(255, 215, 0, 0.4);
+    margin-bottom: 1rem;
+    text-shadow: 0 0 20px rgba(255, 215, 0, 0.6),
+                 0 0 40px rgba(255, 215, 0, 0.4),
+                 0 0 60px rgba(255, 140, 0, 0.2);
+    font-weight: bold;
+    letter-spacing: 1px;
 }
 
-/* Services Grid - COMPACT CARDS */
+.content-section p {
+    color: rgba(255, 255, 255, 0.95);
+    line-height: 1.5;
+    margin-bottom: 1.5rem;
+    font-size: 1rem;
+}
+
+/* Services Grid - COMPACT */
 .services-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-    gap: 1.5rem;
-    margin: 0;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.2rem;
+    margin: 1.5rem 0;
 }
 
 .service-card {
-    background: rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.08);
     padding: 1.5rem;
     border-radius: 10px;
     transition: all 0.3s ease;
-    border: 1px solid rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.15);
     backdrop-filter: blur(8px);
     text-align: center;
 }
 
 .service-card:hover {
-    background: rgba(255, 215, 0, 0.15);
+    background: rgba(255, 215, 0, 0.12);
     border: 1px solid rgba(255, 215, 0, 0.5);
     box-shadow: 0 0 20px rgba(255, 215, 0, 0.4);
     transform: translateY(-3px);
@@ -124,25 +148,157 @@ nav a {
 
 .service-card h3 {
     color: #FFD700;
-    margin-bottom: 1rem;
-    font-size: 1.3rem;
+    margin-bottom: 0.8rem;
+    font-size: 1.2rem;
     text-shadow: 0 0 8px rgba(255, 215, 0, 0.3);
 }
 
 .service-card p {
     color: rgba(255, 255, 255, 0.9);
-    line-height: 1.5;
-    font-size: 0.95rem;
+    line-height: 1.4;
+    font-size: 0.9rem;
     margin: 0;
 }
 
-/* Footer - Smaller */
+/* FORM STYLES - ADDED FOR TRACK, REQUEST, LOGIN PAGES */
+.form-container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 1.8rem;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(15px);
+    border-radius: 15px;
+    border: 2px solid rgba(255, 215, 0, 0.5);
+    box-shadow: 0 0 30px rgba(255, 215, 0, 0.25),
+                0 0 60px rgba(255, 140, 0, 0.15);
+    transition: all 0.3s ease;
+}
+
+/* Form container gets subtle glow when any field is focused */
+.form-container:focus-within {
+    background: rgba(255, 255, 255, 0.12);
+    box-shadow: 0 0 30px rgba(255, 215, 0, 0.2);
+    border: 1px solid rgba(255, 215, 0, 0.3);
+}
+
+.form-group {
+    margin-bottom: 0.8rem;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    color: white;
+    margin-bottom: 0.3rem;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 10px 12px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid rgba(255, 215, 0, 0.4);
+    border-radius: 8px;
+    color: white;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+}
+
+.form-group select {
+    color: #FFD700;
+    font-weight: 600;
+}
+
+.form-group select option {
+    background: #1a1a1a;
+    color: #FFD700;
+    font-weight: 600;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #FFD700;
+    background: rgba(255, 255, 255, 0.15);
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.5),
+                0 0 40px rgba(255, 140, 0, 0.2);
+    transform: translateY(-1px);
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background: #FFD700;
+    color: #222;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 0.8rem;
+}
+
+.submit-btn:hover {
+    background: #ffcc00;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(255, 215, 0, 0.5);
+}
+
+.client-login-link {
+    display: inline-block;
+    padding: 12px 25px;
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    margin-top: 1rem;
+}
+
+.client-login-link:hover {
+    background: white;
+    color: #222;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+    transform: translateY(-2px);
+}
+
+.form-placeholder {
+    text-align: center;
+    color: rgba(255, 255, 255, 0.7);
+    font-style: italic;
+    margin-top: 0.8rem;
+    font-size: 0.75rem;
+}
+
+/* ADDED: Response time message */
+.response-time {
+    text-align: center;
+    color: #FFD700;
+    font-weight: bold;
+    margin-top: 0.8rem;
+    font-size: 0.9rem;
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+}
+
+/* Footer - More Compact */
 footer {
     position: fixed;
     bottom: 0;
     width: 100%;
     background: rgba(0, 0, 0, 0.8);
-    padding: 0.8rem;
+    padding: 0.6rem;
     text-align: center;
     backdrop-filter: blur(10px);
     border-top: 1px solid rgba(255, 215, 0, 0.3);
@@ -155,14 +311,32 @@ footer p {
     font-size: 0.8rem;
 }
 
-/* Mobile - Even more compact */
+/* Mobile - Ultra Compact */
 @media (max-width: 768px) {
+    nav {
+        padding: 0.6rem 0.5rem;
+    }
+    
+    nav ul {
+        gap: 0.6rem;
+    }
+    
+    nav a {
+        font-size: 0.75rem;
+        padding: 0.3rem 0.6rem;
+    }
+    
     .hero-section {
-        padding: 60px 1rem 70px;
+        padding: 90px 0.5rem 100px;
     }
     
     .hero-content h1 {
         font-size: 2rem;
+    }
+    
+    .hero-content > p {
+        font-size: 1rem;
+        margin-bottom: 1.5rem;
     }
     
     .services-grid {
@@ -174,12 +348,52 @@ footer p {
         padding: 1.2rem;
     }
     
-    nav {
-        padding: 0.6rem 0.5rem;
+    .content-section h2 {
+        font-size: 1.5rem;
     }
     
-    nav a {
-        font-size: 0.75rem;
-        padding: 0.3rem 0.6rem;
+    .form-container {
+        padding: 1.2rem;
+        margin: 0 auto;
+    }
+    
+    footer {
+        padding: 0.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-section {
+        padding: 60px 0.5rem 80px;
+    }
+    
+    .hero-content h1 {
+        font-size: 1.8rem;
+    }
+    
+    .service-card {
+        padding: 1rem;
+    }
+    
+    .service-card h3 {
+        font-size: 1.1rem;
+    }
+    
+    .service-card p {
+        font-size: 0.85rem;
+    }
+    
+    .form-container {
+        padding: 1rem;
+    }
+    
+    .form-group {
+        margin-bottom: 0.5rem;
+    }
+    
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        padding: 10px 12px;
     }
 }

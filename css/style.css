@@ -1,172 +1,387 @@
-/* Reset & Global Styles */
-* { 
-    margin: 0; 
-    padding: 0; 
-    box-sizing: border-box; 
+/* master.css - COMPACT ONE-PAGE LAYOUT WITH FORM STYLES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    overflow: hidden;
+    font-family: 'Arial', sans-serif;
 }
 
 body {
-    font-family: 'Arial', sans-serif;
-    line-height: 1.6;
-    color: #333;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    background: #f0f0f0;
+    background: 
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url('../images/traqzo-hero-static.jpeg') center/cover no-repeat fixed;
+    color: white;
 }
 
-/* Navigation */
+/* Navigation - More Compact */
 nav {
-    background: #222;
-    padding: 15px 0;
     position: fixed;
-    width: 100%;
     top: 0;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    padding: 0.8rem 1rem;
     z-index: 1000;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 215, 0, 0.3);
 }
 
 nav ul {
     list-style: none;
     display: flex;
     justify-content: center;
-    gap: 25px;
+    align-items: center;
+    gap: 1rem;
     flex-wrap: wrap;
     margin: 0;
-    padding: 0 20px;
+    padding: 0;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    font-weight: 600;
-    font-size: 14px;
+    font-weight: 500;
+    padding: 0.4rem 0.8rem;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+    font-size: 0.85rem;
 }
 
 nav a:hover {
-    color: #ffcc00;
-}
-
-/* Hero Section - MULTIPLE PATH OPTIONS */
-.hero-section {
-    flex: 1;
-    background: 
-        linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
-        url('images/traqzo-hero-static.jpeg') center/cover no-repeat;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    color: white;
-    padding: 120px 20px 80px;
-    margin-top: 50px;
-    min-height: 100vh;
-}
-
-/* If above doesn't work, try this background instead: */
-/* .hero-section {
-    flex: 1;
-    background: 
-        linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
-        url('../images/traqzo-hero-static.jpeg') center/cover no-repeat;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    color: white;
-    padding: 120px 20px 80px;
-    margin-top: 50px;
-    min-height: 100vh;
-} */
-
-.hero-content {
-    max-width: 800px;
-    padding: 0 20px;
-}
-
-.hero-content h1 {
-    font-size: 3rem;
-    margin-bottom: 20px;
-    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
-}
-
-.hero-content p {
-    font-size: 1.2rem;
-    margin-bottom: 30px;
-    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
-}
-
-/* CTA Buttons */
-.cta-buttons {
-    display: flex;
-    gap: 20px;
-    justify-content: center;
-    flex-wrap: wrap;
-}
-
-.cta-button {
-    display: inline-block;
-    padding: 15px 30px;
-    background: #ffcc00;
-    color: #222;
-    text-decoration: none;
-    border-radius: 5px;
-    font-weight: bold;
-    font-size: 1.1rem;
-    transition: all 0.3s ease;
-    min-width: 180px;
-}
-
-.cta-button:hover {
-    background: #ffaa00;
+    color: #FFD700;
+    text-shadow: 0 0 15px rgba(255, 215, 0, 0.8);
     transform: translateY(-2px);
 }
 
-.cta-button.secondary {
+/* Hero Section - COMPACT for one page */
+.hero-section {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 80px 1rem 70px;
+    background: transparent;
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 1200px;
+    width: 100%;
+    background: transparent;
+    margin: 0 auto;
+}
+
+.hero-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.hero-content > p {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem; /* Reduced margin */
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+    color: rgba(255, 255, 255, 0.9);
+}
+
+/* Content Sections - COMPACT */
+.content-section {
+    background: transparent;
+    margin: 1rem auto;
+    max-width: 1200px;
+    width: 100%;
+}
+
+.content-section h2 {
+    color: #FFD700;
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+}
+
+.content-section p {
+    color: rgba(255, 255, 255, 0.95);
+    line-height: 1.5;
+    margin-bottom: 1.5rem;
+    font-size: 1rem;
+}
+
+/* Services Grid - COMPACT */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.2rem;
+    margin: 1.5rem 0;
+}
+
+.service-card {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 1.5rem;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(8px);
+    text-align: center;
+}
+
+.service-card:hover {
+    background: rgba(255, 215, 0, 0.12);
+    border: 1px solid rgba(255, 215, 0, 0.5);
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.4);
+    transform: translateY(-3px);
+}
+
+.service-card h3 {
+    color: #FFD700;
+    margin-bottom: 0.8rem;
+    font-size: 1.2rem;
+    text-shadow: 0 0 8px rgba(255, 215, 0, 0.3);
+}
+
+.service-card p {
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.4;
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+/* FORM STYLES - UPDATED FOR BETTER FIT AND DROPDOWN */
+.form-container {
+    max-width: 500px;
+    margin: 1rem auto; /* Reduced margin */
+    padding: 2rem; /* Reduced padding */
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(15px);
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    transition: all 0.3s ease;
+    max-height: 75vh; /* Limit height */
+    overflow-y: auto; /* Enable scrolling if needed */
+}
+
+/* Form container gets subtle glow when any field is focused */
+.form-container:focus-within {
+    background: rgba(255, 255, 255, 0.12);
+    box-shadow: 0 0 30px rgba(255, 215, 0, 0.2);
+    border: 1px solid rgba(255, 215, 0, 0.3);
+}
+
+.form-group {
+    margin-bottom: 1.2rem; /* Reduced margin */
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    color: white;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 14px; /* Slightly reduced padding */
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 8px;
+    color: white;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+/* FIX FOR SELECT DROPDOWN - MAKE OPTIONS VISIBLE */
+.form-group select {
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=US-ASCII,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 5'><path fill='%23FFD700' d='M2 0L0 2h4zm0 5L0 3h4z'/></svg>");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 12px;
+    padding-right: 40px;
+}
+
+/* Style the dropdown options */
+.form-group select option {
+    background: #333;
+    color: white;
+    padding: 10px;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #FFD700;
+    background: rgba(255, 255, 255, 0.15);
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.3);
+    transform: translateY(-1px);
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 14px; /* Slightly reduced padding */
+    background: #FFD700;
+    color: #222;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 0.5rem; /* Reduced margin */
+}
+
+.submit-btn:hover {
+    background: #ffcc00;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(255, 215, 0, 0.5);
+}
+
+.client-login-link {
+    display: inline-block;
+    padding: 12px 25px;
     background: transparent;
     color: white;
     border: 2px solid white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    margin-top: 1rem;
 }
 
-.cta-button.secondary:hover {
+.client-login-link:hover {
     background: white;
     color: #222;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+    transform: translateY(-2px);
 }
 
-/* Footer */
-footer {
-    background: #222;
-    color: white;
+.form-placeholder {
     text-align: center;
-    padding: 20px;
-    margin-top: auto;
+    color: rgba(255, 255, 255, 0.7);
+    font-style: italic;
+    margin-top: 1rem; /* Reduced margin */
+    font-size: 0.9rem;
+}
+
+/* Footer - More Compact */
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    padding: 0.6rem;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    border-top: 1px solid rgba(255, 215, 0, 0.3);
+    z-index: 1000;
 }
 
 footer p {
-    margin: 5px 0;
-    font-size: 14px;
+    margin: 0.2rem 0;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.8rem;
 }
 
-/* Responsive */
+/* Mobile - Ultra Compact */
 @media (max-width: 768px) {
+    nav {
+        padding: 0.6rem 0.5rem;
+    }
+    
     nav ul {
-        gap: 15px;
+        gap: 0.6rem;
+    }
+    
+    nav a {
+        font-size: 0.75rem;
+        padding: 0.3rem 0.6rem;
+    }
+    
+    .hero-section {
+        padding: 70px 0.5rem 60px;
     }
     
     .hero-content h1 {
-        font-size: 2.2rem;
+        font-size: 2rem;
     }
     
-    .hero-content p {
+    .hero-content > p {
         font-size: 1rem;
+        margin-bottom: 1rem; /* Further reduced for mobile */
     }
     
-    .cta-buttons {
-        flex-direction: column;
-        align-items: center;
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
     }
     
-    .cta-button {
-        width: 100%;
-        max-width: 250px;
+    .service-card {
+        padding: 1.2rem;
+    }
+    
+    .content-section h2 {
+        font-size: 1.5rem;
+    }
+    
+    .form-container {
+        padding: 1.5rem;
+        margin: 0.5rem auto; /* Further reduced for mobile */
+        max-height: 70vh; /* Slightly smaller on mobile */
+    }
+    
+    .form-group {
+        margin-bottom: 1rem;
+    }
+    
+    footer {
+        padding: 0.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-section {
+        padding: 60px 0.5rem 50px;
+    }
+    
+    .hero-content h1 {
+        font-size: 1.8rem;
+    }
+    
+    .service-card {
+        padding: 1rem;
+    }
+    
+    .service-card h3 {
+        font-size: 1.1rem;
+    }
+    
+    .service-card p {
+        font-size: 0.85rem;
+    }
+    
+    .form-container {
+        padding: 1.2rem;
+        margin: 0.5rem auto;
+    }
+    
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        padding: 10px 12px; /* Smaller on very small screens */
     }
 }

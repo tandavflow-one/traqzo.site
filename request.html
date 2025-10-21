@@ -8,85 +8,96 @@
 </head>
 <body>
 
-  <nav>
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="services.html">Services</a></li>
-      <li><a href="technology.html">Technology</a></li>
-      <li><a href="contact.html">Contact</a></li>
-      <li><a href="request.html">Request Service</a></li>
-      <li><a href="track.html">Track Order</a></li>
-      <li><a href="client-login.html">Client Login</a></li>
-    </ul>
-  </nav>
+  <!-- HEADER -->
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="technology.html">Technology</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="request.html">Request Service</a></li>
+        <li><a href="track.html">Track Order</a></li>
+        <li><a href="client-login.html">Client Login</a></li>
+      </ul>
+    </nav>
+  </header>
 
-  <section class="hero-section">
-    <div class="hero-content">
-      <h1>Request a Service</h1>
-      <p>Tell us what you need – we'll confirm within 2 hours</p>
-      
-      <div class="content-section">
-        <form>
-          <div class="form-group">
-            <label for="name">Name:</label>
-            <input type="text" id="name" name="name" required>
-          </div>
-          
-          <div class="form-group">
-            <label for="company">Company:</label>
-            <input type="text" id="company" name="company" required>
-          </div>
-          
-          <div class="form-group">
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email" required>
-          </div>
-          
-          <div class="form-group">
-            <label for="phone">Phone:</label>
-            <input type="tel" id="phone" name="phone" required>
-          </div>
-          
-          <div class="form-group">
-            <label for="service">Service Needed:</label>
-            <select id="service" name="service" required>
-              <option value="">Select a service</option>
-              <option>Transportation</option>
-              <option>Warehousing</option>
-              <option>Manpower</option>
-              <option>Last-Mile Delivery</option>
-              <option>Dark Stores</option>
-              <option>Supply Chain Consultancy</option>
-              <option>Safety Consultancy</option>
-            </select>
-          </div>
-          
-          <div class="form-group">
-            <label for="pickup">Pickup Location:</label>
-            <input type="text" id="pickup" name="pickup" required>
-          </div>
-          
-          <div class="form-group">
-            <label for="drop">Drop Location:</label>
-            <input type="text" id="drop" name="drop" required>
-          </div>
-          
-          <div class="form-group">
-            <label for="notes">Additional Notes:</label>
-            <textarea id="notes" name="notes" rows="4"></textarea>
-          </div>
-          
-          <button type="submit" class="submit-btn">Submit Request</button>
-        </form>
+  <!-- MAIN CONTENT -->
+  <main>
+    <section class="hero-section">
+      <div class="hero-content">
+        <h1>Request a Service</h1>
+        <p>Tell us what you need – we'll confirm within 2 hours</p>
         
-        <p style="text-align: center; margin-top: 20px; font-style: italic;">
-          (Form is placeholder – backend integration will come later.)
-        </p>
+        <div class="form-container">
+          <form>
+            <div class="form-group">
+              <label for="name">Name:</label>
+              <input type="text" id="name" name="name" required placeholder="Enter your full name">
+            </div>
+            
+            <div class="form-group">
+              <label for="company">Company:</label>
+              <input type="text" id="company" name="company" required placeholder="Enter company name">
+            </div>
+            
+            <div class="form-group">
+              <label for="email">Email:</label>
+              <input type="email" id="email" name="email" required placeholder="Enter your email">
+            </div>
+            
+            <div class="form-group">
+              <label for="phone">Phone:</label>
+              <input type="tel" id="phone" name="phone" required placeholder="Enter your phone number">
+            </div>
+            
+            <div class="form-group">
+              <label for="service">Service Needed:</label>
+              <select id="service" name="service" required>
+                <option value="">Select a service</option>
+                <option>Transportation</option>
+                <option>Warehousing</option>
+                <option>Manpower</option>
+                <option>Last-Mile Delivery</option>
+                <option>Dark Stores</option>
+                <option>Supply Chain Consultancy</option>
+                <option>Safety Consultancy</option>
+              </select>
+            </div>
+            
+            <div class="form-group">
+              <label for="pickup">Pickup Location:</label>
+              <input type="text" id="pickup" name="pickup" required placeholder="Enter pickup address">
+            </div>
+            
+            <div class="form-group">
+              <label for="drop">Drop Location:</label>
+              <input type="text" id="drop" name="drop" required placeholder="Enter delivery address">
+            </div>
+            
+            <div class="form-group">
+              <label for="notes">Additional Notes:</label>
+              <textarea id="notes" name="notes" rows="4" placeholder="Any special requirements or instructions"></textarea>
+            </div>
+            
+            <button type="submit" class="submit-btn">Submit Request</button>
+            
+            <div class="response-time">
+              We'll get in touch with you within 2 hours!
+            </div>
+          </form>
+          
+          <p class="form-placeholder">
+            (Form is placeholder – backend integration will come later.)
+          </p>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
+  <!-- FOOTER -->
   <footer>
     <p>© 2025 Traqzo Transportation Solutions</p>
     <p>Email: support@traqzo.in | Pudukkottai, Tamil Nadu, India</p>

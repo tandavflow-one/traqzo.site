@@ -26,7 +26,7 @@
       <h1>Track Your Shipment</h1>
       <p>Enter your AWB or Reference ID to check the latest status</p>
       
-      <div class="content-section">
+      <div class="form-container">
         <form onsubmit="event.preventDefault(); alert('Tracking system coming soon! For detailed tracking, please log in to your client dashboard.');">
           <div class="form-group">
             <label for="awb">AWB / Reference ID:</label>
@@ -36,14 +36,14 @@
           <button type="submit" class="submit-btn">Track Shipment</button>
         </form>
         
-        <div style="text-align: center; margin-top: 30px;">
-          <p style="font-style: italic; margin-bottom: 20px;">
+        <div style="text-align: center; margin-top: 2rem;">
+          <p class="form-placeholder">
             (This is a placeholder – backend integration will be added later.)
           </p>
-          <p style="margin-bottom: 15px;">
+          <p style="margin: 1.5rem 0 1rem; color: rgba(255,255,255,0.8);">
             For detailed tracking and comprehensive reports, please access your client dashboard:
           </p>
-          <a href="client-login.html" class="cta-button">Access Client Dashboard</a>
+          <a href="client-login.html" class="client-login-link">Access Client Dashboard</a>
         </div>
       </div>
     </div>
