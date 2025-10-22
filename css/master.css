@@ -1,4 +1,4 @@
-/* master.css - COMPACT ONE-PAGE LAYOUT WITH FORM STYLES */
+/* master.css - COMPACT ONE-PAGE LAYOUT WITH GOLDEN GLASS FORM STYLES */
 * {
     margin: 0;
     padding: 0;
@@ -78,8 +78,8 @@ nav a:hover {
 }
 
 .hero-content h1 {
-    font-size: 2.5rem;
-    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
     text-shadow: 0 0 20px rgba(255, 215, 0, 0.6),
                  0 0 40px rgba(255, 215, 0, 0.4),
                  0 0 60px rgba(255, 140, 0, 0.2);
@@ -90,7 +90,7 @@ nav a:hover {
 
 .hero-content > p {
     font-size: 1.1rem;
-    margin-bottom: 2rem;
+    margin-bottom: 1.2rem;
     text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
     color: rgba(255, 255, 255, 0.9);
 }
@@ -160,7 +160,7 @@ nav a:hover {
     margin: 0;
 }
 
-/* FORM STYLES - ADDED FOR TRACK, REQUEST, LOGIN PAGES */
+/* FORM STYLES - GOLDEN GLASS THEME */
 .form-container {
     max-width: 600px;
     margin: 0 auto;
@@ -174,11 +174,10 @@ nav a:hover {
     transition: all 0.3s ease;
 }
 
-/* Form container gets subtle glow when any field is focused */
 .form-container:focus-within {
     background: rgba(255, 255, 255, 0.12);
     box-shadow: 0 0 30px rgba(255, 215, 0, 0.2);
-    border: 1px solid rgba(255, 215, 0, 0.3);
+    border: 2px solid rgba(255, 215, 0, 0.3);
 }
 
 .form-group {
@@ -188,50 +187,129 @@ nav a:hover {
 
 .form-group label {
     display: block;
-    color: white;
+    color: #FFD700;
     margin-bottom: 0.3rem;
     font-weight: 600;
     font-size: 0.9rem;
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
 }
 
 .form-group input,
-.form-group select,
 .form-group textarea {
     width: 100%;
     padding: 10px 12px;
-    background: rgba(255, 255, 255, 0.1);
-    border: 2px solid rgba(255, 215, 0, 0.4);
+    background: rgba(255, 255, 255, 0.08);
+    border: 2px solid rgba(255, 215, 0, 0.5);
     border-radius: 8px;
-    color: white;
+    color: rgba(255, 255, 255, 0.9);
     font-size: 0.95rem;
     transition: all 0.3s ease;
 }
 
-.form-group select {
-    color: #FFD700;
-    font-weight: 600;
-}
-
-.form-group select option {
-    background: #1a1a1a;
-    color: #FFD700;
-    font-weight: 600;
-}
-
 .form-group input::placeholder,
 .form-group textarea::placeholder {
-    color: rgba(255, 255, 255, 0.6);
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.form-group input:hover,
+.form-group textarea:hover {
+    border-color: #FFD700;
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.4),
+                0 0 30px rgba(255, 140, 0, 0.15);
+    background: rgba(255, 255, 255, 0.12);
 }
 
 .form-group input:focus,
-.form-group select:focus,
 .form-group textarea:focus {
     outline: none;
     border-color: #FFD700;
     background: rgba(255, 255, 255, 0.15);
-    box-shadow: 0 0 20px rgba(255, 215, 0, 0.5),
-                0 0 40px rgba(255, 140, 0, 0.2);
+    box-shadow: 0 0 25px rgba(255, 215, 0, 0.6),
+                0 0 50px rgba(255, 140, 0, 0.3),
+                inset 0 0 10px rgba(255, 215, 0, 0.1);
     transform: translateY(-1px);
+}
+
+/* === GOLDEN GLASS SELECT FIELD === */
+.form-group select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #fff;
+    background: linear-gradient(
+        145deg,
+        rgba(255, 215, 0, 0.4) 0%,
+        rgba(255, 140, 0, 0.25) 100%
+    );
+    border: 2px solid #FFD700;
+    box-shadow:
+        0 0 20px rgba(255, 215, 0, 0.4),
+        inset 0 0 15px rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.form-group select:hover,
+.form-group select:focus {
+    border-color: #FFD700;
+    box-shadow:
+        0 0 30px rgba(255, 215, 0, 0.6),
+        0 0 50px rgba(255, 140, 0, 0.4),
+        inset 0 0 15px rgba(255, 215, 0, 0.2);
+    background: linear-gradient(
+        145deg,
+        rgba(255, 215, 0, 0.5) 0%,
+        rgba(255, 140, 0, 0.35) 100%
+    );
+    color: #fff;
+    outline: none;
+}
+
+.form-group select option {
+    background: rgba(40, 30, 0, 0.95);
+    color: #FFD700;
+    font-weight: 600;
+    padding: 8px;
+    border: none;
+}
+
+/* === GOLDEN GLASS EFFECT FOR FILLED FIELDS === */
+.form-group input.filled,
+.form-group textarea.filled,
+.form-group select.filled {
+    background: linear-gradient(
+        145deg,
+        rgba(255, 215, 0, 0.25) 0%,
+        rgba(255, 140, 0, 0.15) 100%
+    );
+    border-color: #FFD700;
+    box-shadow: 
+        0 0 20px rgba(255, 215, 0, 0.5),
+        0 0 40px rgba(255, 140, 0, 0.3),
+        inset 0 0 10px rgba(255, 215, 0, 0.2);
+    color: #fff;
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+}
+
+/* Special glow for Last-Mile Delivery selection */
+.form-group select.filled[value="Last-Mile Delivery"] {
+    background: linear-gradient(
+        145deg,
+        rgba(255, 215, 0, 0.5) 0%,
+        rgba(255, 140, 0, 0.35) 100%
+    );
+    box-shadow: 
+        0 0 25px rgba(255, 215, 0, 0.7),
+        0 0 50px rgba(255, 140, 0, 0.5),
+        inset 0 0 15px rgba(255, 215, 0, 0.3);
+    color: #fff;
+    font-weight: bold;
 }
 
 .submit-btn {
@@ -282,7 +360,6 @@ nav a:hover {
     font-size: 0.75rem;
 }
 
-/* ADDED: Response time message */
 .response-time {
     text-align: center;
     color: #FFD700;
@@ -331,7 +408,7 @@ footer p {
     }
     
     .hero-content h1 {
-        font-size: 2rem;
+        font-size: 1.6rem;
     }
     
     .hero-content > p {
@@ -357,6 +434,10 @@ footer p {
         margin: 0 auto;
     }
     
+    .form-group {
+        margin-bottom: 0.6rem;
+    }
+    
     footer {
         padding: 0.5rem;
     }
@@ -368,7 +449,7 @@ footer p {
     }
     
     .hero-content h1 {
-        font-size: 1.8rem;
+        font-size: 1.4rem;
     }
     
     .service-card {
